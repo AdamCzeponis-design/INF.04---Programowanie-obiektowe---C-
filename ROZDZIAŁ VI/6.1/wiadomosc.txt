@@ -1,0 +1,2 @@
+Cześć! To jest testowa wiadomość zapisana w pliku tekstowym.
+Polskie znaki takie jak ą, ć, ę, ł, ń, ó, ś, ź, ż powinny wyświetlić się poprawnie.
